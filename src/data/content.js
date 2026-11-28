@@ -124,6 +124,11 @@ const pubmat = (slug, title, alt) => ({
 
 export const pubmats = [
   pubmat(
+    'philippine-startup-challenge-ncr',
+    'Philippine Startup Challenge — NCR',
+    'Philippine Startup Challenge NCR pubmat: bold multicolour "STARTUP" lettering with an astronaut in place of the A, above the event partners\' logos.',
+  ),
+  pubmat(
     'csd-fair-26-day-1',
     "CSD Fair '26 — Day 1",
     "CSD Fair '26 Day 1 pubmat: oversized DAY 1 lettering over a red-toned fantasy battlefield.",
